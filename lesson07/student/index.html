@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>【生徒用】第07回｜バリアントでコンポーネントを進化させよう</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="hero">
+<div class="hero-inner">
+<div class="hero-top">
+<div class="hero-lesson-num">Figma LESSON 07 / 40</div>
+<div class="hero-tags">
+<span class="hero-tag ht-basic">#コンポーネント②</span>
+<span class="hero-tag ht-time">⏱ 50分</span>
+<span class="hero-tag" style="font-size:11px;font-weight:700;padding:3px 10px;border-radius:5px;background:rgba(26,188,254,.25);color:#1ABCFE;">📖 生徒用</span>
+</div>
+</div>
+<h1>バリアントでコンポーネントを進化させよう<br><em style="font-size:16px;font-weight:400;">バリアント・Type・State・インスタンス切替</em></h1>
+<div class="hero-goal"><span class="gi">🎯</span><span>バリアントでType・Stateプロパティを設定し、インスタンスから右パネルで切り替えて使えるようになる</span></div>
+</div>
+</div>
+<div class="wrap">
+<div class="section-label" style="font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:14px;">📅 50分の流れ</div><div class="timeline"><div class="tl-item"><div class="tl-row"><div class="tl-time">0〜10分</div><div class="tl-label">バリアントの概念を説明</div><div class="tl-badge tb-talk">話す</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">10〜30分</div><div class="tl-label">バリアントを作成する</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">30〜45分</div><div class="tl-label">インスタンスで切り替える</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">45〜50分</div><div class="tl-label">ワーク</div><div class="tl-badge tb-extra">まとめ</div></div></div>
+</div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">1</div>
+<div class="sec-title">バリアントとは</div>
+<div class="sec-time">10〜30分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>バリアントは1つのコンポーネントに複数のバリエーション（状態・種類）を持たせる機能です。ボタンのPrimary・Secondary・Ghost、状態のDefault・Hover・Disabled——全てを1つのコンポーネントとして管理できます。</div></div><div class="intro-box"><div class="intro-icon">🔀</div><div class="intro-title">バリアントを使うメリット</div><div style="font-size:14px;line-height:1.8;color:#555;">• 全バリエーションを<strong>1ファイルで一元管理</strong><br>• 配置後に右パネルから<strong>インスタンスでバリアントを切替</strong>できる<br>• <strong>共通部分を変えると全バリアントに反映</strong>される<br>• デザインシステムの<strong>状態一覧</strong>としてドキュメント化できる</div></div><div class="point-card"><div class="point-tag">コンポーネント②</div><div style="font-weight:700;font-size:15px;margin-bottom:6px;">バリアントの命名規則</div><div style="font-size:13.5px;line-height:1.8;color:#555;">プロパティ名の例：<br>• <code>Type</code>：Primary / Secondary / Ghost / Danger<br>• <code>State</code>：Default / Hover / Active / Disabled<br>• <code>Size</code>：Small / Medium / Large<br><br>コンポーネント名の / でグループ化：<code>Button/Primary</code>・<code>Button/Secondary</code></div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">2</div>
+<div class="sec-title">バリアントとはを実践しよう</div>
+<div class="sec-time">30〜45分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>手順に沿って操作してみましょう。</div></div><div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><div class="step-title">既存のPrimaryボタンを選択</div><div class="step-desc">コンポーネント（◇アイコン）を選択</div></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-body"><div class="step-title">右パネルの「+」→ Add variant</div><div class="step-desc">バリアントが追加される</div></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-body"><div class="step-title">追加バリアントの見た目を変更</div><div class="step-desc">背景透明・枠線追加 → Secondary</div></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-body"><div class="step-title">さらにGhostバリアントを追加</div><div class="step-desc">文字色のみ変える</div></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-body"><div class="step-title">プロパティ名を「Type」にする</div><div class="step-desc">Primary / Secondary / Ghost</div></div></div>
+<div class="step"><div class="step-num">6</div><div class="step-body"><div class="step-title">インスタンスを選択して右パネルのTypeを変える</div><div class="step-desc">切り替わることを確認</div></div></div>
+</div><div class="tip-box"><div class="tip-icon">💡</div><div style="font-size:13.5px;line-height:1.8;">バリアントはFigmaで最も強力な機能の一つです。最初は難しく感じますが、慣れるとデザイン速度が格段に上がります。まずは2つのバリアント（Primary / Secondary）から始めましょう。</div></div><div class="quiz"><div class="quiz-header"><div class="quiz-icon">❓</div><div class="quiz-title">確認クイズ</div></div><div class="quiz-q">❓ コンポーネントにバリアントを追加するには？</div><div class="quiz-options"><div class="quiz-option ">右クリック→コピー</div><div class="quiz-option correct">右パネルの「+」→ Add variant</div><div class="quiz-option ">Ctrl+D で複製</div></div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num orange">✏️</div>
+<div class="sec-title">ワーク（15分）</div>
+<div class="sec-time">45〜50分</div>
+</div><div class="work-box"><div class="work-title">✏️ ワーク（15分）</div><div class="work-step"><div class="work-num">1</div><div style="font-size:14px;line-height:1.7;">今回学んだバリアントでコンポーネントを進化させようを自分のプロジェクトに取り入れよう。</div></div><div class="work-step"><div class="work-num">2</div><div style="font-size:14px;line-height:1.7;">アレンジして自分らしいデザインにしよう。</div></div><div class="work-step"><div class="work-num">3</div><div style="font-size:14px;line-height:1.7;"><strong>チャレンジ：</strong>さらに発展させた要素を追加しよう。</div></div></div></div><div class="checklist"><div class="checklist-title">📋 今日のチェックリスト</div><div class="check-item"><div class="check-box"></div><div class="check-text">バリアントの追加（Add variant）ができた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">Type・State プロパティが設定できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">インスタンスで右パネルからバリアントを切り替えられた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">全バリアントが1つのコンポーネントにまとまっている</div></div></div>
+<div style="height:40px;"></div>
+<div style="text-align:center;color:var(--muted);font-size:13px;padding:24px 0;border-top:1px solid var(--border);">
+第07回 / 全40回　｜　Figma UIデザインコース　©2026
+</div>
+</div>
+<script>
+document.querySelectorAll('.check-box').forEach(b=>b.addEventListener('click',function(){this.classList.toggle('checked');}));
+document.querySelectorAll('.code-block').forEach(function(block){
+  var btn=block.querySelector('.copy-btn');
+  if(!btn)return;
+  btn.addEventListener('click',function(){
+    var text=block.querySelector('.code-body').innerText;
+    navigator.clipboard.writeText(text).then(function(){
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    }).catch(function(){
+      var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      document.execCommand('copy');document.body.removeChild(ta);
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    });
+  });
+});
+</script>
+</body>
+</html>

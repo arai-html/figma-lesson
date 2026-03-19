@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>【生徒用】第03回｜テキスト・カラースタイルとエフェクト</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="hero">
+<div class="hero-inner">
+<div class="hero-top">
+<div class="hero-lesson-num">Figma LESSON 03 / 40</div>
+<div class="hero-tags">
+<span class="hero-tag ht-basic">#基礎③</span>
+<span class="hero-tag ht-time">⏱ 50分</span>
+<span class="hero-tag" style="font-size:11px;font-weight:700;padding:3px 10px;border-radius:5px;background:rgba(26,188,254,.25);color:#1ABCFE;">📖 生徒用</span>
+</div>
+</div>
+<h1>テキスト・カラースタイルとエフェクト<br><em style="font-size:16px;font-weight:400;">テキストスタイル・タイポグラフィ・カラースタイル・Drop Shadow</em></h1>
+<div class="hero-goal"><span class="gi">🎯</span><span>H1〜BodyのテキストスタイルとカラーパレットをFigmaに登録して一括管理でき、影エフェクトが設定できるようになる</span></div>
+</div>
+</div>
+<div class="wrap">
+<div class="section-label" style="font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:14px;">📅 50分の流れ</div><div class="timeline"><div class="tl-item"><div class="tl-row"><div class="tl-time">0〜10分</div><div class="tl-label">テキスト設定とスタイルの概念を説明</div><div class="tl-badge tb-talk">話す</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">10〜25分</div><div class="tl-label">テキストスタイルを登録する</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">25〜40分</div><div class="tl-label">カラースタイルと影を設定する</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">40〜50分</div><div class="tl-label">ワーク・チェックリスト</div><div class="tl-badge tb-extra">まとめ</div></div></div>
+</div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">1</div>
+<div class="sec-title">テキストスタイルを作ろう</div>
+<div class="sec-time">0〜25分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>テキストスタイルを登録しておくことで、全画面でフォントを統一・一括変更できます。CSSのタイポグラフィ変数と同じ考え方です。</div></div><div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><div class="step-title">T キーでテキストを作成</div><div class="step-desc">見出し用のテキストを入力：「メインタイトル」</div></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-body"><div class="step-title">右パネルでフォントを設定する</div><div class="step-desc">Font: Noto Sans JP / Style: Bold / Size: 32</div></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-body"><div class="step-title">Line Height（行間）を設定</div><div class="step-desc">140% が見出しの読みやすい行間です</div></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-body"><div class="step-title">右パネルの「Text」横の「+」をクリック</div><div class="step-desc">スタイルとして保存できます</div></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-body"><div class="step-title">名前をつけて保存</div><div class="step-desc">「Heading/H1」と入力してEnter</div></div></div>
+</div><div class="intro-box"><div class="intro-icon">📐</div><div class="intro-title">タイポグラフィスケール（推奨設定）</div><div style="font-size:14px;line-height:1.8;color:#555;"><strong>Heading/H1</strong>：32px / Bold / Line-height 140%<br><strong>Heading/H2</strong>：24px / Bold / Line-height 140%<br><strong>Heading/H3</strong>：18px / SemiBold / Line-height 150%<br><strong>Body/Regular</strong>：16px / Regular / Line-height 175%<br><strong>Body/Small</strong>：13px / Regular / Line-height 160%<br><br>このスケールをスタイル登録しておくとデザインの一貫性が保てます。</div></div><div class="point-card"><div class="point-tag">テキストとCSSの対応関係</div><div style="font-weight:700;font-size:15px;margin-bottom:6px;">知っておくと開発連携がスムーズになる</div><div style="font-size:13.5px;line-height:1.8;color:#555;"><code>font-family</code> → Font Family（フォントの種類）<br><code>font-size</code> → Font Size（文字サイズ）<br><code>font-weight</code> → Font Weight（太さ）<br><code>line-height</code> → Line Height（行間）<br><code>letter-spacing</code> → Letter Spacing（文字間隔）<br><br>FigmaのInspectパネルでこれらのCSSが自動生成されます！</div></div><div class="quiz"><div class="quiz-header"><div class="quiz-icon">❓</div><div class="quiz-title">確認クイズ</div></div><div class="quiz-q">テキストスタイルを保存する場所は？</div><div class="quiz-options"><div class="quiz-option ">ツールバーの左側</div><div class="quiz-option correct">右パネルの「Text」横の「+」ボタン</div><div class="quiz-option ">レイヤーパネルの上部</div></div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">2</div>
+<div class="sec-title">カラースタイルと影（Drop Shadow）を設定しよう</div>
+<div class="sec-time">25〜40分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>カラースタイルを登録しておくと、一か所色を変えるだけでデザイン全体に反映されます。</div></div><div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><div class="step-title">矩形を選択してFillのカラーボックスをクリック</div><div class="step-desc">カラーピッカーが開きます</div></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-body"><div class="step-title">#1ABCFE を入力</div><div class="step-desc">ブランドのプライマリカラー</div></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-body"><div class="step-title">カラーピッカー右上の「スタイル」アイコンをクリック</div><div class="step-desc">スタイルとして保存できます</div></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-body"><div class="step-title">名前をつけて保存</div><div class="step-desc">「Primary/Blue」と入力</div></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-body"><div class="step-title">同様に4〜5色のカラースタイルを登録</div><div class="step-desc">後で一括変更できます</div></div></div>
+</div><div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><div class="step-title">影を付けたい要素を選択</div><div class="step-desc">矩形やカード要素など</div></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-body"><div class="step-title">右パネルのEffectsの「+」をクリック</div><div class="step-desc">Drop Shadowが追加されます</div></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-body"><div class="step-title">Effectsのアイコンをクリックして詳細設定</div><div class="step-desc">詳細パネルが開きます</div></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-body"><div class="step-title">値を設定する</div><div class="step-desc">X=0・Y=4・Blur=20・Spread=0</div></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-body"><div class="step-title">カラーを設定</div><div class="step-desc">#000000 で透明度を8%に設定</div></div></div>
+</div><div class="tip-box"><div class="tip-icon">💡</div><div style="font-size:13.5px;line-height:1.8;">影のカラーは <strong>黒（#000000）に低い透明度</strong>を設定するのがベストプラクティスです。<code>Y=4・Blur=20・Color=rgba(0,0,0,0.08)</code> が標準的なソフトシャドウです。硬い影（Blur=0）は避けてモダンなデザインにしましょう。</div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num orange">✏️</div>
+<div class="sec-title">ワーク（15分）</div>
+<div class="sec-time">40〜50分</div>
+</div><div class="work-box"><div class="work-title">✏️ ワーク（15分）</div><div class="work-step"><div class="work-num">1</div><div style="font-size:14px;line-height:1.7;">Heading/H1・H2・H3・Body/Regular・Body/Smallの5つのテキストスタイルを登録しよう。</div></div><div class="work-step"><div class="work-num">2</div><div style="font-size:14px;line-height:1.7;">Primary（#1ABCFE）・Secondary（#0d1b2a）・Neutral（#F0F4F8）の3色のカラースタイルを登録しよう。</div></div><div class="work-step"><div class="work-num">3</div><div style="font-size:14px;line-height:1.7;"><strong>チャレンジ：</strong>カードコンポーネント（W=320・角丸12・白背景・影付き）を作り、タイトル・本文・ボタンを配置しオートレイアウトで整えよう。</div></div></div></div><div class="checklist"><div class="checklist-title">📋 今日のチェックリスト</div><div class="check-item"><div class="check-box"></div><div class="check-text">H1〜Bodyのテキストスタイルが登録できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">カラースタイルが3色以上登録できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">影（Drop Shadow）が設定できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">別の要素にスタイルを適用できた</div></div></div>
+<div style="height:40px;"></div>
+<div style="text-align:center;color:var(--muted);font-size:13px;padding:24px 0;border-top:1px solid var(--border);">
+第03回 / 全40回　｜　Figma UIデザインコース　©2026
+</div>
+</div>
+<script>
+document.querySelectorAll('.check-box').forEach(b=>b.addEventListener('click',function(){this.classList.toggle('checked');}));
+document.querySelectorAll('.code-block').forEach(function(block){
+  var btn=block.querySelector('.copy-btn');
+  if(!btn)return;
+  btn.addEventListener('click',function(){
+    var text=block.querySelector('.code-body').innerText;
+    navigator.clipboard.writeText(text).then(function(){
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    }).catch(function(){
+      var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      document.execCommand('copy');document.body.removeChild(ta);
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    });
+  });
+});
+</script>
+</body>
+</html>

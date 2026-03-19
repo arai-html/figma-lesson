@@ -1,0 +1,259 @@
+
+/* ── Figma新カリキュラム CSS ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --primary:   #1ABCFE;
+  --dark:      #0d1117;
+  --accent:    #0099CC;
+  --text-on:   #ffffff;
+  --bg:        #f0f4f8;
+  --surface:   #ffffff;
+  --border:    #dde3ea;
+  --text:      #1a202c;
+  --text-sub:  #4a5568;
+  --radius:    10px;
+  --shadow:    0 2px 12px rgba(0,0,0,.08);
+}
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+  font-size: 15px;
+}
+
+/* ── ヘッダー ── */
+.lesson-header {
+  background: linear-gradient(135deg, #0d1117 0%, #1a2332 100%);
+  color: #fff;
+  padding: 28px 32px 24px;
+  border-bottom: 4px solid #1ABCFE;
+}
+.header-meta { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; flex-wrap: wrap; }
+.course-tag {
+  background: #1ABCFE; color: #0d1117;
+  font-weight: 900; font-size: 11px; padding: 3px 10px;
+  border-radius: 4px; letter-spacing: .05em;
+}
+.lesson-num { color: rgba(255,255,255,.6); font-size: 13px; }
+.role-badge { font-size: 11px; padding: 2px 8px; border-radius: 4px; font-weight: 700; }
+.teacher-badge { background: #ff6b6b; color: #fff; }
+.student-badge { background: #51cf66; color: #fff; }
+.lesson-title { font-size: clamp(20px,3vw,28px); font-weight: 900; margin-bottom: 6px; color: #fff; }
+.lesson-subtitle { color: rgba(255,255,255,.65); font-size: 13px; margin-bottom: 14px; }
+.lesson-goal {
+  background: rgba(26,188,254,.15);
+  border-left: 3px solid #1ABCFE;
+  padding: 10px 14px; border-radius: 0 6px 6px 0;
+  font-size: 14px;
+}
+.goal-label { color: #1ABCFE; font-weight: 700; margin-right: 8px; }
+
+/* ── メイン ── */
+.lesson-main { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+
+/* ── セクション ── */
+.section {
+  background: var(--surface); border-radius: var(--radius);
+  box-shadow: var(--shadow); margin-bottom: 28px; overflow: hidden;
+}
+.section-header {
+  background: #1ABCFE; color: #0d1117;
+  padding: 12px 20px; display: flex; align-items: center; gap: 10px;
+}
+.section-num {
+  background: #0d1117; color: #1ABCFE;
+  font-weight: 900; font-size: 13px; padding: 2px 9px; border-radius: 4px;
+}
+.section-title { font-weight: 700; font-size: 16px; }
+.section-time { margin-left: auto; font-size: 12px; opacity: .75; }
+.section-body { padding: 20px 24px; }
+
+/* ── タイムライン ── */
+.timeline { margin-bottom: 24px; }
+.timeline-row {
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 10px 0; border-bottom: 1px solid var(--border);
+}
+.timeline-row:last-child { border-bottom: none; }
+.tl-time {
+  min-width: 80px; font-size: 12px; font-weight: 700;
+  color: #1ABCFE; padding-top: 2px;
+}
+.tl-title { font-weight: 700; font-size: 14px; }
+.tl-type { font-size: 12px; color: var(--text-sub); margin-top: 2px; }
+
+/* ── コードブロック ── */
+.code-block {
+  background: #0d1117; border-radius: 8px;
+  margin: 18px 0 36px 0; overflow: hidden;
+  border: 1px solid #30363d;
+}
+.code-header {
+  background: #161b22; padding: 8px 16px;
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1px solid #30363d;
+}
+.code-label { color: #8b949e; font-size: 12px; font-family: 'JetBrains Mono', monospace; }
+.copy-btn {
+  background: #30363d; color: #8b949e; border: none;
+  font-size: 11px; padding: 3px 10px; border-radius: 4px;
+  cursor: pointer; transition: background .2s;
+}
+.copy-btn:hover { background: #1ABCFE; color: #0d1117; }
+.code-block pre {
+  padding: 16px 20px; overflow-x: auto; font-size: 13px; line-height: 1.7;
+}
+.code-block code { font-family: 'JetBrains Mono', monospace; color: #e6edf3; }
+
+/* シンタックスカラー */
+.kw  { color: #ff79c6; }  /* キーワード */
+.fn  { color: #8be9fd; }  /* 関数・プロパティ */
+.cs  { color: #f1fa8c; }  /* 文字列 */
+.cm  { color: #6272a4; }  /* コメント */
+.cn  { color: #bd93f9; }  /* 数値 */
+.ck  { color: #50fa7b; }  /* 真偽値・タグ */
+
+/* ── 吹き出し ── */
+.callout { border-radius: 8px; padding: 14px 18px; margin: 16px 0; font-size: 14px; }
+.callout-speak {
+  background: #e8f8ff; border-left: 4px solid #1ABCFE;
+}
+.callout-speak::before { content: "💬 講師："; font-weight: 700; color: #0099CC; display: block; margin-bottom: 4px; }
+.callout-note {
+  background: #fff8e1; border-left: 4px solid #ffc107;
+}
+.callout-note::before { content: "📝 講師メモ："; font-weight: 700; color: #e65100; display: block; margin-bottom: 4px; }
+.callout-student {
+  background: #f0fff4; border-left: 4px solid #51cf66;
+}
+.callout-student::before { content: "💡 ポイント："; font-weight: 700; color: #2f9e44; display: block; margin-bottom: 4px; }
+
+/* ── イントロボックス ── */
+.intro-box {
+  background: linear-gradient(135deg, #e8f8ff, #f0f4ff);
+  border: 1px solid #bee3f8; border-radius: 10px;
+  padding: 18px 22px; margin: 16px 0;
+  display: flex; gap: 14px; align-items: flex-start;
+}
+.intro-icon { font-size: 28px; line-height: 1; }
+.intro-title { font-weight: 700; color: #0099CC; margin-bottom: 6px; font-size: 15px; }
+.intro-body { font-size: 14px; line-height: 1.8; }
+
+/* ── ポイントカード ── */
+.point-card {
+  background: linear-gradient(135deg, #0d1117, #1a2332);
+  color: #fff; border-radius: 10px;
+  padding: 20px 22px; margin: 16px 0;
+}
+.point-card-label { color: #1ABCFE; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 4px; }
+.point-card-title { font-size: 18px; font-weight: 900; margin-bottom: 10px; }
+.point-card-sub { font-size: 12px; color: rgba(255,255,255,.5); margin-bottom: 12px; }
+.point-card-body { font-size: 14px; line-height: 1.8; color: rgba(255,255,255,.85); }
+
+/* ── Tipボックス ── */
+.tip-box {
+  background: #fff8e1; border: 1px solid #ffe082;
+  border-radius: 8px; padding: 14px 18px; margin: 16px 0;
+  font-size: 14px;
+}
+.tip-box::before { content: "💡 Tip："; font-weight: 700; color: #e65100; }
+
+/* ── ワークボックス ── */
+.work-box {
+  background: #f0fff4; border: 2px dashed #51cf66;
+  border-radius: 10px; padding: 18px 22px; margin: 16px 0;
+}
+.work-box-title { font-weight: 700; color: #2f9e44; margin-bottom: 10px; font-size: 15px; }
+.work-box ol { padding-left: 20px; }
+.work-box li { margin-bottom: 8px; font-size: 14px; }
+
+/* ── クイズ ── */
+.quiz-box {
+  background: #fff; border: 2px solid #1ABCFE;
+  border-radius: 10px; padding: 18px 22px; margin: 16px 0;
+}
+.quiz-q { font-weight: 700; margin-bottom: 12px; font-size: 15px; }
+.quiz-q::before { content: "❓ "; }
+.quiz-choices { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.quiz-choices li {
+  padding: 10px 14px; border-radius: 6px;
+  background: #f8f9fa; border: 2px solid transparent;
+  cursor: pointer; font-size: 14px; transition: all .15s;
+}
+.quiz-choices li.correct { background: #d3f9d8; border-color: #51cf66; font-weight: 700; }
+
+/* ── チェックリスト ── */
+.checklist {
+  background: #fff; border-radius: 8px; padding: 16px 20px;
+  border: 1px solid var(--border); margin-top: 24px;
+}
+.checklist-title { font-weight: 700; margin-bottom: 10px; color: #0099CC; }
+.checklist ul { list-style: none; }
+.checklist li { padding: 6px 0; font-size: 14px; border-bottom: 1px solid #f0f0f0; }
+.checklist li:last-child { border-bottom: none; }
+.checklist li::before { content: "☐ "; color: #1ABCFE; font-weight: 700; }
+
+/* ── フッター ── */
+.lesson-footer {
+  text-align: center; padding: 20px;
+  color: var(--text-sub); font-size: 12px;
+  border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between;
+  max-width: 860px; margin: 0 auto;
+}
+.footer-tag { color: #1ABCFE; font-weight: 700; }
+
+/* ── ステップボックス（Figma操作手順用）── */
+.step-box {
+  background: var(--surface); border-radius: 10px;
+  border: 1px solid var(--border);
+  margin: 16px 0; overflow: hidden;
+}
+.step-box-title {
+  background: #1ABCFE; color: #0d1117;
+  font-weight: 700; padding: 10px 16px; font-size: 14px;
+}
+.step-list { padding: 16px 20px; counter-reset: step; }
+.step-item {
+  display: flex; gap: 14px; align-items: flex-start;
+  padding: 10px 0; border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+.step-item:last-child { border-bottom: none; }
+.step-num {
+  min-width: 26px; height: 26px;
+  background: #1ABCFE; color: #0d1117;
+  border-radius: 50%; font-weight: 900; font-size: 12px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.step-content { flex: 1; }
+.step-action { font-weight: 700; color: #0099CC; }
+.step-detail { color: var(--text-sub); font-size: 13px; margin-top: 2px; }
+
+/* ── ショートカットバッジ ── */
+.shortcut-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+  gap: 10px; margin: 16px 0;
+}
+.shortcut-item {
+  background: var(--surface); border-radius: 8px;
+  border: 1px solid var(--border); padding: 12px 14px;
+  display: flex; align-items: center; gap: 10px;
+}
+.shortcut-key {
+  background: #0d1117; color: #1ABCFE;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px; font-weight: 700; padding: 3px 8px;
+  border-radius: 4px; white-space: nowrap;
+}
+.shortcut-desc { font-size: 13px; color: var(--text-sub); }
+
+@media (max-width: 600px) {
+  .lesson-header { padding: 20px 16px; }
+  .lesson-main { padding: 20px 12px 40px; }
+  .section-body { padding: 16px; }
+}

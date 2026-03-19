@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>【生徒用】第06回｜プロトタイプで動くデモを作ろう</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="hero">
+<div class="hero-inner">
+<div class="hero-top">
+<div class="hero-lesson-num">Figma LESSON 06 / 40</div>
+<div class="hero-tags">
+<span class="hero-tag ht-basic">#プロトタイプ①</span>
+<span class="hero-tag ht-time">⏱ 50分</span>
+<span class="hero-tag" style="font-size:11px;font-weight:700;padding:3px 10px;border-radius:5px;background:rgba(26,188,254,.25);color:#1ABCFE;">📖 生徒用</span>
+</div>
+</div>
+<h1>プロトタイプで動くデモを作ろう<br><em style="font-size:16px;font-weight:400;">プロトタイプ・画面遷移・Smart Animate</em></h1>
+<div class="hero-goal"><span class="gi">🎯</span><span>2画面間に画面遷移を設定してプレビューでき、Smart Animateで滑らかな遷移が実装できるようになる</span></div>
+</div>
+</div>
+<div class="wrap">
+<div class="section-label" style="font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:14px;">📅 50分の流れ</div><div class="timeline"><div class="tl-item"><div class="tl-row"><div class="tl-time">0〜10分</div><div class="tl-label">プロトタイプとは何かを説明</div><div class="tl-badge tb-talk">話す</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">10〜25分</div><div class="tl-label">画面遷移を設定する</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">25〜40分</div><div class="tl-label">Smart Animateを設定する</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">40〜50分</div><div class="tl-label">ワーク</div><div class="tl-badge tb-extra">まとめ</div></div></div>
+</div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">1</div>
+<div class="sec-title">プロトタイプとは</div>
+<div class="sec-time">10〜25分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>プロトタイプはコードを書かずに、クリックで画面が遷移するデモを作る機能です。クライアントへのプレゼン・ユーザーテスト・エンジニアへの動き確認に使います。</div></div><div class="intro-box"><div class="intro-icon">▶</div><div class="intro-title">プロトタイプでできること</div><div style="font-size:14px;line-height:1.8;color:#555;">• ボタンをクリックして<strong>画面を遷移</strong>させる<br>• モーダルを<strong>開く・閉じる</strong><br>• <strong>Smart Animate</strong>で要素が移動するアニメーション<br>• <strong>ホバー</strong>時のスタイル変化</div></div><div class="point-card"><div class="point-tag">プロトタイプ①</div><div style="font-weight:700;font-size:15px;margin-bottom:6px;">Smart Animateの仕組み</div><div style="font-size:13.5px;line-height:1.8;color:#555;">2つのフレーム間で<strong>同じ名前・同じ種類の要素</strong>を検出して自動でアニメーションを生成します。Frame AとFrame Bで「Button」という同じ名前があれば、その要素が移動・変形するアニメーションが自動生成されます。</div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">2</div>
+<div class="sec-title">プロトタイプとはを実践しよう</div>
+<div class="sec-time">25〜40分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>手順に沿って操作してみましょう。</div></div><div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><div class="step-title">2つのフレームを用意する</div><div class="step-desc">ホーム画面・詳細画面</div></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-body"><div class="step-title">Prototypeタブに切り替える</div><div class="step-desc">右パネル上部のPrototypeをクリック</div></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-body"><div class="step-title">ボタンを選択して青い点（+）をドラッグ</div><div class="step-desc">詳細画面に接続</div></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-body"><div class="step-title">Trigger=On click・Action=Navigate toを設定</div><div class="step-desc"></div></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-body"><div class="step-title">▶プレビューでボタンをクリック</div><div class="step-desc">遷移することを確認</div></div></div>
+<div class="step"><div class="step-num">6</div><div class="step-body"><div class="step-title">接続線を選択してSmart Animateに変更</div><div class="step-desc">Ease out・300ms</div></div></div>
+</div><div class="tip-box"><div class="tip-icon">💡</div><div style="font-size:13.5px;line-height:1.8;">Smart Animateを使うときは<strong>レイヤー名を揃える</strong>のが重要です。名前が違うと別要素として扱われクロスディゾルブになります。要素名を確認してから設定しましょう。</div></div><div class="quiz"><div class="quiz-header"><div class="quiz-icon">❓</div><div class="quiz-title">確認クイズ</div></div><div class="quiz-q">❓ Figmaで画面遷移を設定する際に切り替えるタブは？</div><div class="quiz-options"><div class="quiz-option ">Designタブ</div><div class="quiz-option correct">Prototypeタブ</div><div class="quiz-option ">Inspectタブ</div></div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num orange">✏️</div>
+<div class="sec-title">ワーク（15分）</div>
+<div class="sec-time">40〜50分</div>
+</div><div class="work-box"><div class="work-title">✏️ ワーク（15分）</div><div class="work-step"><div class="work-num">1</div><div style="font-size:14px;line-height:1.7;">今回学んだプロトタイプで動くデモを作ろうを自分のプロジェクトに取り入れよう。</div></div><div class="work-step"><div class="work-num">2</div><div style="font-size:14px;line-height:1.7;">アレンジして自分らしいデザインにしよう。</div></div><div class="work-step"><div class="work-num">3</div><div style="font-size:14px;line-height:1.7;"><strong>チャレンジ：</strong>さらに発展させた要素を追加しよう。</div></div></div></div><div class="checklist"><div class="checklist-title">📋 今日のチェックリスト</div><div class="check-item"><div class="check-box"></div><div class="check-text">Prototypeタブで画面遷移が設定できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">▶プレビューで遷移が確認できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">Smart Animateでアニメーション付き遷移が設定できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">Starting Frameが設定できた</div></div></div>
+<div style="height:40px;"></div>
+<div style="text-align:center;color:var(--muted);font-size:13px;padding:24px 0;border-top:1px solid var(--border);">
+第06回 / 全40回　｜　Figma UIデザインコース　©2026
+</div>
+</div>
+<script>
+document.querySelectorAll('.check-box').forEach(b=>b.addEventListener('click',function(){this.classList.toggle('checked');}));
+document.querySelectorAll('.code-block').forEach(function(block){
+  var btn=block.querySelector('.copy-btn');
+  if(!btn)return;
+  btn.addEventListener('click',function(){
+    var text=block.querySelector('.code-body').innerText;
+    navigator.clipboard.writeText(text).then(function(){
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    }).catch(function(){
+      var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      document.execCommand('copy');document.body.removeChild(ta);
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    });
+  });
+});
+</script>
+</body>
+</html>

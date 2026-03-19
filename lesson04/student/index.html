@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>【生徒用】第04回｜グリッドと整列</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="hero">
+<div class="hero-inner">
+<div class="hero-top">
+<div class="hero-lesson-num">Figma LESSON 04 / 40</div>
+<div class="hero-tags">
+<span class="hero-tag ht-basic">#基礎④</span>
+<span class="hero-tag ht-time">⏱ 50分</span>
+<span class="hero-tag" style="font-size:11px;font-weight:700;padding:3px 10px;border-radius:5px;background:rgba(26,188,254,.25);color:#1ABCFE;">📖 生徒用</span>
+</div>
+</div>
+<h1>グリッドと整列<br><em style="font-size:16px;font-weight:400;">12カラムグリッド・レイアウトグリッド・整列・均等配置</em></h1>
+<div class="hero-goal"><span class="gi">🎯</span><span>12カラムグリッドを設定してデザインの骨格を作り、整列・均等配置機能でピクセルパーフェクトなレイアウトが作れるようになる</span></div>
+</div>
+</div>
+<div class="wrap">
+<div class="section-label" style="font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:14px;">📅 50分の流れ</div><div class="timeline"><div class="tl-item"><div class="tl-row"><div class="tl-time">0〜10分</div><div class="tl-label">グリッドシステムの概念を説明</div><div class="tl-badge tb-talk">話す</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">10〜25分</div><div class="tl-label">レイアウトグリッドを設定する</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">25〜40分</div><div class="tl-label">整列・均等配置を実践する</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">40〜50分</div><div class="tl-label">ワーク・チェックリスト</div><div class="tl-badge tb-extra">まとめ</div></div></div>
+</div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">1</div>
+<div class="sec-title">グリッドシステムとは何か</div>
+<div class="sec-time">0〜10分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>グリッドはデザインの骨格です。12カラムグリッドに沿って要素を配置することで、整ったプロらしいレイアウトが作れます。</div></div><div class="intro-box"><div class="intro-icon">📐</div><div class="intro-title">12カラムグリッドの標準設定</div><div style="font-size:14px;line-height:1.8;color:#555;"><strong>デスクトップ（1440px）</strong>：Columns=12 / Margin=80 / Gutter=24<br><strong>タブレット（768px）</strong>：Columns=8 / Margin=32 / Gutter=20<br><strong>スマホ（375px）</strong>：Columns=4 / Margin=20 / Gutter=16<br><br>コンテンツ幅 = 全体幅 − Margin×2。例：1440px の場合は <strong>1440 − 160 = 1280px</strong></div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">2</div>
+<div class="sec-title">レイアウトグリッドを設定しよう</div>
+<div class="sec-time">10〜25分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>フレームを選択した状態で右パネルにLayout Gridを設定します。Ctrl+Shift+4でグリッドの表示/非表示を切り替えられます。</div></div><div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><div class="step-title">デスクトップフレーム（1440×900）を選択</div><div class="step-desc">前回作ったフレームを使用</div></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-body"><div class="step-title">右パネルのLayout Gridの「+」をクリック</div><div class="step-desc">グリッドが追加されます</div></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-body"><div class="step-title">グリッドアイコンをクリックして詳細設定</div><div class="step-desc">GridからColumnsに変更</div></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-body"><div class="step-title">Count=12・Margin=80・Gutter=24 を入力</div><div class="step-desc">デスクトップ標準設定</div></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-body"><div class="step-title">Ctrl+Shift+4 でグリッドの表示/非表示</div><div class="step-desc">デザイン中は表示・確認時は非表示にできる</div></div></div>
+</div><div class="shortcut-grid"><div class="shortcut-item"><span class="shortcut-key">Ctrl+Shift+4</span><span class="shortcut-desc">グリッド表示切替</span></div><div class="shortcut-item"><span class="shortcut-key">Alt+A</span><span class="shortcut-desc">左揃え</span></div><div class="shortcut-item"><span class="shortcut-key">Alt+D</span><span class="shortcut-desc">右揃え</span></div><div class="shortcut-item"><span class="shortcut-key">Alt+V</span><span class="shortcut-desc">上揃え</span></div><div class="shortcut-item"><span class="shortcut-key">Alt+B</span><span class="shortcut-desc">下揃え</span></div><div class="shortcut-item"><span class="shortcut-key">Alt+H</span><span class="shortcut-desc">水平中央揃え</span></div><div class="shortcut-item"><span class="shortcut-key">Alt+G</span><span class="shortcut-desc">垂直中央揃え</span></div><div class="shortcut-item"><span class="shortcut-key">Ctrl+Alt+T</span><span class="shortcut-desc">均等配置</span></div></div><div class="quiz"><div class="quiz-header"><div class="quiz-icon">❓</div><div class="quiz-title">確認クイズ</div></div><div class="quiz-q">Webデザインで標準的に使う列数は？</div><div class="quiz-options"><div class="quiz-option ">6カラム</div><div class="quiz-option correct">12カラム</div><div class="quiz-option ">16カラム</div></div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">3</div>
+<div class="sec-title">整列・均等配置をマスターしよう</div>
+<div class="sec-time">25〜40分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>複数要素を選択して右パネルの整列ボタンを使いましょう。手動ドラッグより正確で速いです。</div></div><div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><div class="step-title">Shiftクリックまたはドラッグで複数要素を選択</div><div class="step-desc"></div></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-body"><div class="step-title">右パネル上部の整列アイコンを使う</div><div class="step-desc">左・中央・右揃え / 上・中央・下揃え</div></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-body"><div class="step-title">「Distribute horizontally」</div><div class="step-desc">水平方向に等間隔で配置</div></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-body"><div class="step-title">「Distribute vertically」</div><div class="step-desc">垂直方向に等間隔で配置</div></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-body"><div class="step-title">フレームの中央に要素を配置する</div><div class="step-desc">Align horizontal center + Align vertical center を両方押す</div></div></div>
+</div><div class="tip-box"><div class="tip-icon">💡</div><div style="font-size:13.5px;line-height:1.8;">フレームの中央に要素を配置したいときは、要素を選択して右パネルの<strong>「水平中央揃え」と「垂直中央揃え」を両方クリック</strong>します。ボタン内のテキスト・アイコンの中央揃えに毎回使います。</div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num orange">✏️</div>
+<div class="sec-title">ワーク（15分）</div>
+<div class="sec-time">40〜50分</div>
+</div><div class="work-box"><div class="work-title">✏️ ワーク（15分）</div><div class="work-step"><div class="work-num">1</div><div style="font-size:14px;line-height:1.7;">デスクトップフレーム（1440×900）に12カラムグリッドを設定しよう（Margin=80・Gutter=24）。Ctrl+Shift+4でグリッドの表示/非表示を切り替えて確認しよう。</div></div><div class="work-step"><div class="work-num">2</div><div style="font-size:14px;line-height:1.7;">カード要素を4枚並べ、「Distribute horizontally」で水平均等配置・「上揃え」を使って整えよう。</div></div><div class="work-step"><div class="work-num">3</div><div style="font-size:14px;line-height:1.7;"><strong>チャレンジ：</strong>スマホ用フレーム（375×812）に4カラムグリッドを設定し（Margin=20・Gutter=16）、同じカードを縦に並べたモバイルレイアウトを作ろう。</div></div></div></div><div class="checklist"><div class="checklist-title">📋 今日のチェックリスト</div><div class="check-item"><div class="check-box"></div><div class="check-text">12カラムグリッドが設定できた（Count=12・Margin=80・Gutter=24）</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">Ctrl+Shift+4でグリッドの表示/非表示が切り替えられた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">複数要素を整列・均等配置できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">デスクトップとスマホで異なるグリッドが設定できた</div></div></div>
+<div style="height:40px;"></div>
+<div style="text-align:center;color:var(--muted);font-size:13px;padding:24px 0;border-top:1px solid var(--border);">
+第04回 / 全40回　｜　Figma UIデザインコース　©2026
+</div>
+</div>
+<script>
+document.querySelectorAll('.check-box').forEach(b=>b.addEventListener('click',function(){this.classList.toggle('checked');}));
+document.querySelectorAll('.code-block').forEach(function(block){
+  var btn=block.querySelector('.copy-btn');
+  if(!btn)return;
+  btn.addEventListener('click',function(){
+    var text=block.querySelector('.code-body').innerText;
+    navigator.clipboard.writeText(text).then(function(){
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    }).catch(function(){
+      var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      document.execCommand('copy');document.body.removeChild(ta);
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    });
+  });
+});
+</script>
+</body>
+</html>

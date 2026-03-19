@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>【講師用】第02回｜オートレイアウトとコンポーネント</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="hero">
+<div class="hero-inner">
+<div class="hero-top">
+<div class="hero-lesson-num">Figma LESSON 02 / 40</div>
+<div class="hero-tags">
+<span class="hero-tag ht-basic">#基礎②</span>
+<span class="hero-tag ht-time">⏱ 50分</span>
+<span class="hero-tag" style="font-size:11px;font-weight:700;padding:3px 10px;border-radius:5px;background:rgba(255,80,80,.25);color:#ff8080;">🎓 講師用</span>
+</div>
+</div>
+<h1>オートレイアウトとコンポーネント<br><em style="font-size:16px;font-weight:400;">Shift+A・Padding・Gap・コンポーネント・インスタンス</em></h1>
+<div class="hero-goal"><span class="gi">🎯</span><span>Shift+Aでオートレイアウトを適用してPadding・Gapを設定でき、コンポーネント化でUIパーツを再利用できるようになる</span></div>
+</div>
+</div>
+<div class="wrap">
+<div class="section-label" style="font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:14px;">📅 50分の流れ</div><div class="timeline"><div class="tl-item"><div class="tl-row"><div class="tl-time">0〜10分</div><div class="tl-label">オートレイアウトの概念を説明</div><div class="tl-badge tb-talk">話す</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">10〜30分</div><div class="tl-label">オートレイアウトを作成・設定する</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">30〜45分</div><div class="tl-label">コンポーネントの基本を実践</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">45〜50分</div><div class="tl-label">ワーク・チェックリスト</div><div class="tl-badge tb-extra">まとめ</div></div></div>
+</div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">1</div>
+<div class="sec-title">オートレイアウトとは何か</div>
+<div class="sec-time">0〜10分</div>
+</div><div class="callout info"><div class="callout-icon">💬</div><div class="callout-body"><strong>講師がこう話す</strong>「オートレイアウトはFigmaで最も重要な機能の一つです。要素を横・縦に並べたとき、中身が増減しても自動でレイアウトが調整されます。CSSのFlexboxと全く同じ考え方なので、HTML/CSSを知っている人はすぐ理解できます。」</div></div><div class="intro-box"><div class="intro-icon">🔧</div><div class="intro-title">オートレイアウトを使う前・後の違い</div><div style="font-size:14px;line-height:1.8;color:#555;"><strong>使う前 ❌</strong>：テキストが変わるたびにボタンのサイズを手動で調整しなければならない<br><strong>使った後 ✅</strong>：テキストが増減しても、ボタンが自動でリサイズされる<br><br>ボタン・カード・ナビゲーション・リストなど、繰り返す要素全てに使うのが現代Figmaの基本です。</div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">2</div>
+<div class="sec-title">オートレイアウトを使ってみよう</div>
+<div class="sec-time">10〜30分</div>
+</div><div class="callout info"><div class="callout-icon">💬</div><div class="callout-body"><strong>講師がこう話す</strong>「まずボタンを手作業で作ってから、オートレイアウトを適用してみましょう。テキストを変えたときの動きの違いを体験してください。」</div></div><div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><div class="step-title">T キーでテキストツールを選択</div><div class="step-desc">キャンバスをクリックして「送信する」と入力</div></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-body"><div class="step-title">テキストを選択したまま Shift+A を押す</div><div class="step-desc">オートレイアウトが適用されます（枠が出る）</div></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-body"><div class="step-title">Padding（内側余白）を設定する</div><div class="step-desc">右パネルのPadding → 上下16・左右32 を入力</div></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-body"><div class="step-title">Fillに色を設定する</div><div class="step-desc">#1ABCFE → 角丸を8に設定</div></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-body"><div class="step-title">テキストを「キャンセル」に変える</div><div class="step-desc">ボタンが自動でリサイズされることを確認！</div></div></div>
+</div><div class="point-card"><div class="point-tag">オートレイアウトの3大設定</div><div style="font-weight:700;font-size:15px;margin-bottom:6px;">この3つを覚えれば80%は使いこなせる</div><div style="font-size:13.5px;line-height:1.8;color:#555;"><strong>方向</strong>：横（Row）か縦（Column）か ← 右パネルで選択<br><strong>Gap（間隔）</strong>：要素と要素の間隔 ← CSSのgapと同じ<br><strong>Padding（余白）</strong>：コンテナの内側余白 ← CSSのpaddingと同じ<br><br><code>Hug contents</code>（中身にフィット）と <code>Fixed</code>（固定サイズ）の使い分けも覚えよう。</div></div><div class="tip-box"><div class="tip-icon">💡</div><div style="font-size:13.5px;line-height:1.8;">オートレイアウトはCSSの <code>display: flex</code> と対応しています。HTML/CSS経験者は「Flexboxと同じ」と思えばOKです。direction・gap・paddingの3つが共通の概念です。</div></div><div class="quiz"><div class="quiz-header"><div class="quiz-icon">❓</div><div class="quiz-title">確認クイズ</div></div><div class="quiz-q">オートレイアウトを適用するショートカットは？</div><div class="quiz-options"><div class="quiz-option wrong">Ctrl+A</div><div class="quiz-option correct">Shift+A</div><div class="quiz-option wrong">Alt+A</div></div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">3</div>
+<div class="sec-title">コンポーネントで部品を再利用しよう</div>
+<div class="sec-time">30〜45分</div>
+</div><div class="callout info"><div class="callout-icon">💬</div><div class="callout-body"><strong>講師がこう話す</strong>「コンポーネントは繰り返し使う部品を一か所で定義して、変更を全体に一括反映できる仕組みです。プログラミングの関数や変数と同じ考え方です。1回変えれば全部変わる——これがFigmaの強みです。」</div></div><div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><div class="step-title">先ほど作ったボタンを選択</div><div class="step-desc">オートレイアウトが適用された状態のもの</div></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-body"><div class="step-title">Ctrl+Alt+K（Mac: ⌘+Alt+K）を押す</div><div class="step-desc">コンポーネント化されます（ひし形◇のアイコンになる）</div></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-body"><div class="step-title">コンポーネントに名前をつける</div><div class="step-desc">レイヤーパネルで「Button/Primary」と入力</div><div class="step-sub">Button/の部分がグループ名になる</div></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-body"><div class="step-title">Ctrl+D で複製する</div><div class="step-desc">複製されたものが「インスタンス」です</div></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-body"><div class="step-title">インスタンスのテキストを変える</div><div class="step-desc">「キャンセル」に変えてみる → 親は変わらない</div></div></div>
+<div class="step"><div class="step-num">6</div><div class="step-body"><div class="step-title">親コンポーネントのFill色を変える</div><div class="step-desc">全インスタンスに自動で反映される！</div></div></div>
+</div><div class="point-card"><div class="point-tag">コンポーネントの命名規則</div><div style="font-weight:700;font-size:15px;margin-bottom:6px;">チームで統一することが大切</div><div style="font-size:13.5px;line-height:1.8;color:#555;">名前に <code>/</code> を使うとグループ化されます。<br><br>例：<code>Button/Primary</code>・<code>Button/Secondary</code>・<code>Button/Ghost</code><br><br>アセットパネル（Alt+2）でグループとして整理されて管理しやすくなります。</div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num orange">✏️</div>
+<div class="sec-title">ワーク（15分）</div>
+<div class="sec-time">45〜50分</div>
+</div><div class="work-box"><div class="work-title">✏️ ワーク（15分）</div><div class="work-step"><div class="work-num">1</div><div style="font-size:14px;line-height:1.7;">ナビゲーションバーをオートレイアウトで作ろう。ロゴ・メニュー項目（ホーム・サービス・会社概要）・お問い合わせボタンを横並びに配置し、Gapを設定しよう。</div></div><div class="work-step"><div class="work-num">2</div><div style="font-size:14px;line-height:1.7;">Primaryボタンをコンポーネント化（Ctrl+Alt+K）し、Ctrl+Dで5個複製して、それぞれラベルを変えてみよう。</div></div><div class="work-step"><div class="work-num">3</div><div style="font-size:14px;line-height:1.7;"><strong>チャレンジ：</strong>親コンポーネントの背景色を変えて、全インスタンスに一括反映されることを確認しよう。</div></div></div></div><div class="checklist"><div class="checklist-title">📋 今日のチェックリスト</div><div class="check-item"><div class="check-box"></div><div class="check-text">Shift+Aでオートレイアウトが適用できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">方向・Gap・Paddingが設定できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">テキストが変わってもボタンが自動でリサイズされた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">Ctrl+Alt+Kでコンポーネント化し、インスタンスで使えた</div></div></div>
+<div style="height:40px;"></div>
+<div style="text-align:center;color:var(--muted);font-size:13px;padding:24px 0;border-top:1px solid var(--border);">
+第02回 / 全40回　｜　Figma UIデザインコース　©2026
+</div>
+</div>
+<script>
+document.querySelectorAll('.check-box').forEach(b=>b.addEventListener('click',function(){this.classList.toggle('checked');}));
+document.querySelectorAll('.code-block').forEach(function(block){
+  var btn=block.querySelector('.copy-btn');
+  if(!btn)return;
+  btn.addEventListener('click',function(){
+    var text=block.querySelector('.code-body').innerText;
+    navigator.clipboard.writeText(text).then(function(){
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    }).catch(function(){
+      var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      document.execCommand('copy');document.body.removeChild(ta);
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    });
+  });
+});
+</script>
+</body>
+</html>

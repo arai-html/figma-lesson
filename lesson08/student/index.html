@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>【生徒用】第08回｜デザインシステムの基礎</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="hero">
+<div class="hero-inner">
+<div class="hero-top">
+<div class="hero-lesson-num">Figma LESSON 08 / 40</div>
+<div class="hero-tags">
+<span class="hero-tag ht-basic">#DS基礎</span>
+<span class="hero-tag ht-time">⏱ 50分</span>
+<span class="hero-tag" style="font-size:11px;font-weight:700;padding:3px 10px;border-radius:5px;background:rgba(26,188,254,.25);color:#1ABCFE;">📖 生徒用</span>
+</div>
+</div>
+<h1>デザインシステムの基礎<br><em style="font-size:16px;font-weight:400;">カラートークン・Semantic Color・ファイル構成</em></h1>
+<div class="hero-goal"><span class="gi">🎯</span><span>カラートークン（Primitive/Semantic）を設計・登録し、デザインシステムファイルの骨格が作れるようになる</span></div>
+</div>
+</div>
+<div class="wrap">
+<div class="section-label" style="font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:14px;">📅 50分の流れ</div><div class="timeline"><div class="tl-item"><div class="tl-row"><div class="tl-time">0〜10分</div><div class="tl-label">デザインシステムを説明</div><div class="tl-badge tb-talk">話す</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">10〜25分</div><div class="tl-label">カラートークンを設計・登録</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">25〜40分</div><div class="tl-label">コンポーネントを整理する</div><div class="tl-badge tb-do">操作</div></div></div>
+<div class="tl-item"><div class="tl-row"><div class="tl-time">40〜50分</div><div class="tl-label">ワーク</div><div class="tl-badge tb-extra">まとめ</div></div></div>
+</div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">1</div>
+<div class="sec-title">デザインシステムとは</div>
+<div class="sec-time">10〜25分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>デザインシステムはUIパーツの設計ルール集です。カラー・タイポグラフィ・コンポーネントを一元管理することで、どの画面でも一貫したデザインが保てます。</div></div><div class="intro-box"><div class="intro-icon">🏗</div><div class="intro-title">デザインシステムの4大要素</div><div style="font-size:14px;line-height:1.8;color:#555;"><strong>① Foundations</strong>：カラー・タイポグラフィ・スペーシング・グリッド<br><strong>② Components</strong>：Button・Input・Card・Modal<br><strong>③ Patterns</strong>：フォームレイアウト・カードグリッドなど<br><strong>④ Guidelines</strong>：使用ルール・アクセシビリティ基準</div></div><div class="point-card"><div class="point-tag">DS基礎</div><div style="font-weight:700;font-size:15px;margin-bottom:6px;">Semantic Color Token</div><div style="font-size:13.5px;line-height:1.8;color:#555;"><strong>Primitive</strong>：Blue/100・Blue/500・Blue/900のように段階で管理<br><strong>Semantic</strong>：Color/Primary → Blue/500のようにマッピング<br><br>Semanticトークンを使うとダークモード対応が簡単になります。<br><code>Color/Background</code>を Light→White・Dark→ #1a1a1a に変えるだけで全画面が切り替わります。</div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num fig">2</div>
+<div class="sec-title">デザインシステムとはを実践しよう</div>
+<div class="sec-time">25〜40分</div>
+</div><div class="callout info"><div class="callout-icon">📖</div><div class="callout-body"><strong>今日のポイント</strong>手順に沿って操作してみましょう。</div></div><div class="steps"><div class="step"><div class="step-num">1</div><div class="step-body"><div class="step-title">新しいFigmaファイルを「Design System」で作成</div><div class="step-desc"></div></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-body"><div class="step-title">ページを3つ作る</div><div class="step-desc">Colors・Typography・Components</div></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-body"><div class="step-title">Colorsページでカラースウォッチを作成</div><div class="step-desc">矩形＋ラベルテキストで色見本</div></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-body"><div class="step-title">全カラーをカラースタイルに登録</div><div class="step-desc">Primary・Secondary・Neutralなど</div></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-body"><div class="step-title">Componentsページにコンポーネントを整理</div><div class="step-desc">Button・Input・Cardを配置</div></div></div>
+</div><div class="tip-box"><div class="tip-icon">💡</div><div style="font-size:13.5px;line-height:1.8;">デザインシステムはプロジェクトの規模に合わせましょう。小さなプロジェクトでは<strong>カラースタイル5色＋テキストスタイル5種＋コンポーネント10個</strong>から始めれば十分です。</div></div><div class="quiz"><div class="quiz-header"><div class="quiz-icon">❓</div><div class="quiz-title">確認クイズ</div></div><div class="quiz-q">❓ カラーを「Primary」「Background」など意味で管理する層を何という？</div><div class="quiz-options"><div class="quiz-option ">Primitive</div><div class="quiz-option correct">Semantic</div><div class="quiz-option ">Variable</div></div></div></div><div class="section">
+<div class="sec-header">
+<div class="sec-num orange">✏️</div>
+<div class="sec-title">ワーク（15分）</div>
+<div class="sec-time">40〜50分</div>
+</div><div class="work-box"><div class="work-title">✏️ ワーク（15分）</div><div class="work-step"><div class="work-num">1</div><div style="font-size:14px;line-height:1.7;">今回学んだデザインシステムの基礎を自分のプロジェクトに取り入れよう。</div></div><div class="work-step"><div class="work-num">2</div><div style="font-size:14px;line-height:1.7;">アレンジして自分らしいデザインにしよう。</div></div><div class="work-step"><div class="work-num">3</div><div style="font-size:14px;line-height:1.7;"><strong>チャレンジ：</strong>さらに発展させた要素を追加しよう。</div></div></div></div><div class="checklist"><div class="checklist-title">📋 今日のチェックリスト</div><div class="check-item"><div class="check-box"></div><div class="check-text">デザインシステムの4大要素が説明できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">Primitive/SemanticのカラートークンがFigmaに登録できた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">3ページ構成のデザインシステムファイルが作れた</div></div><div class="check-item"><div class="check-box"></div><div class="check-text">アセットパネルでコンポーネントが確認できた</div></div></div>
+<div style="height:40px;"></div>
+<div style="text-align:center;color:var(--muted);font-size:13px;padding:24px 0;border-top:1px solid var(--border);">
+第08回 / 全40回　｜　Figma UIデザインコース　©2026
+</div>
+</div>
+<script>
+document.querySelectorAll('.check-box').forEach(b=>b.addEventListener('click',function(){this.classList.toggle('checked');}));
+document.querySelectorAll('.code-block').forEach(function(block){
+  var btn=block.querySelector('.copy-btn');
+  if(!btn)return;
+  btn.addEventListener('click',function(){
+    var text=block.querySelector('.code-body').innerText;
+    navigator.clipboard.writeText(text).then(function(){
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    }).catch(function(){
+      var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      document.execCommand('copy');document.body.removeChild(ta);
+      btn.textContent='✅ コピー済み';btn.classList.add('copied');
+      setTimeout(function(){btn.textContent='📋 コピー';btn.classList.remove('copied');},2000);
+    });
+  });
+});
+</script>
+</body>
+</html>
